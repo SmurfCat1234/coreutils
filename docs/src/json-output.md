@@ -42,3 +42,14 @@ whatever `-h`, `-k` or `-B` would print.
 $ du -s src --output-format=json
 [{"size":118784,"name":"src"}]
 ```
+
+## `wc`
+
+An array with one object per line, the total included (named `"total"`, not
+translated): `filename`, `lines`, `words`, `characters` (`-m`), `bytes` and
+`max_line_length`.
+
+```
+$ wc --output-format=json notes.txt
+[{"filename":"notes.txt","lines":3,"words":12,"bytes":61}]
+```
