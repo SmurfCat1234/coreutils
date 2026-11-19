@@ -76,3 +76,12 @@ An object with the printed fields: `kernel_name`, `node_name`,
 $ uname -sm --output-format=json
 {"kernel_name":"Linux","machine":"x86_64"}
 ```
+
+## `env`
+
+An array with one `{"name", "value"}` object per variable.
+
+```
+$ env --output-format=json -i LANG=C
+[{"name":"LANG","value":"C"}]
+```
