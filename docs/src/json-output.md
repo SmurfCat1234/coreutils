@@ -125,3 +125,13 @@ and the time and uptime split in `time_hour`, ..., `uptime_total_seconds`.
 $ uptime --output-format=json
 {"time":"00:29:46","uptime":"8 days, 7:05","users":2,"load_1m":3.26,"load_5m":4.02,"load_15m":3.06,"time_hour":0,"time_minute":29,"time_second":46,"uptime_days":8,"uptime_hours":7,"uptime_minutes":5,"uptime_total_seconds":716751}
 ```
+
+## `cksum`
+
+An array with one object per file: `filename` and `hash`, or for the CRC,
+BSD and SysV sums, `filename`, `checksum` and `blocks`.
+
+```
+$ cksum -a sha256 --untagged notes.txt --output-format=json
+[{"filename":"notes.txt","hash":"8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4"}]
+```
