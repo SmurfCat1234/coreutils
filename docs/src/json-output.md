@@ -77,7 +77,7 @@ $ uname -sm --output-format=json
 {"kernel_name":"Linux","machine":"x86_64"}
 ```
 
-## `env`
+## `env` and `printenv`
 
 An array with one `{"name", "value"}` object per variable.
 
